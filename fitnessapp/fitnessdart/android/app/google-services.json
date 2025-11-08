@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "811622601646",
+    "project_id": "travel-4fdfb",
+    "storage_bucket": "travel-4fdfb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:811622601646:android:0129ea25502c4b3ce1ee3f",
+        "android_client_info": {
+          "package_name": "com.example.fitnessdart"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "811622601646-vq11me7338gfuqpj588aggemjeigq2gp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fitnessdart",
+            "certificate_hash": "ce1b082fcf7dd9396144a54ff73d38e8f0fdca14"
+          }
+        },
+        {
+          "client_id": "811622601646-f3oijvrsa0n0ml97mh38hc5r272v2p9p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5CWb4N1yWmDX_fEIi9AmnaRDlQQjJd9M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "811622601646-f3oijvrsa0n0ml97mh38hc5r272v2p9p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "811622601646-bl4e3ibtrpimp48mm1sf3qc4r5131fu3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.torusim"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:811622601646:android:4813721ea4389081e1ee3f",
+        "android_client_info": {
+          "package_name": "com.example.torusim"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "811622601646-f3oijvrsa0n0ml97mh38hc5r272v2p9p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5CWb4N1yWmDX_fEIi9AmnaRDlQQjJd9M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "811622601646-f3oijvrsa0n0ml97mh38hc5r272v2p9p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "811622601646-bl4e3ibtrpimp48mm1sf3qc4r5131fu3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.torusim"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

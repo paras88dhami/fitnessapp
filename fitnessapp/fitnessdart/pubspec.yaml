@@ -1,0 +1,44 @@
+name: fitnessdart
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.4.0
+  google_sign_in: ^6.1.4
+  logging: ^1.2.0
+  shared_preferences: ^2.0.15
+  font_awesome_flutter: ^10.5.0
+  lottie: ^2.6.0
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.0.4
+  logger: ^2.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_native_splash: ^2.3.10
+  flutter_lints: ^5.0.0
+
+# ✅ Correctly placed flutter_native_splash configuration block
+flutter_native_splash:
+  color: "#0A1A2F" # Background navy blue
+  image: assets/splash_icon.png # Replace with your logo
+  android: true
+  ios: true
+  fullscreen: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/background_nepal.jpg
+    - assets/Converted_Traveller_Image.jpg
+    - assets/splash_animation.json
+    
